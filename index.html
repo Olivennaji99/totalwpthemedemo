@@ -8,35 +8,45 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
+
     <nav id="up">
-        <div class="nav-bar">
-            <!-- <div> -->
-                <div>
-                <img src="./pictures/logo.png" alt="Boost logo">
-                </div>
-                <div>
-                    <ul>
-                        <li><a href="#">HOME</a></li>
-                        <li><a href="#">FEATURES</a></li>
-                        <li><a href="#">PRESS</a></li>
-                        <li><a href="#">REVIEWS</a></li>
-                        <li><a href="#">DEMOS</a></li>
-                        <li><a href="#" class="bt">Get Started</a></li>
-                    </ul>
-                    
-                </div>
-            </div>
-        <!-- </div> -->
-    </nav>
+    <div class="nav-bar">
+        <img src="./pictures/logo.png" alt="Boost logo">
+
+        <div class="hamburger">
+            <i class='bx bx-menu'></i>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">FEATURES</a></li>
+            <li><a href="#">PRESS</a></li>
+            <li><a href="#">REVIEWS</a></li>
+            <li><a href="#">DEMOS</a></li>
+            <li><a href="#" class="bt">Get Started</a></li>
+        </ul>
+    </div>
+</nav>
+
 
     <section class="boost">
+        <div class="hero-content">
         <h2>BUILD BETTER WEBSITES <br>THE BETTER WAY, <br>WITH TOTAL</h2>
         <button>BOOST YOUR WEBSITE TODAY <i class='bx bx-chevrons-right'></i></button>
+        </div>
     </section>
-    <section>
+
+    <div class="size-icons">
+        <div class="demos">
+            <img src="./pictures/demos.png" alt="demos icons">
+            <p>Demos</p>
+        </div>
+    </div>
+
+    <section class="premium">
         <h3>PREMIUM THEME FEATURES</h3>
         <div><i class='bx bx-dots-horizontal-rounded'></i></div>
-        <div>
+        <div class="ft">
             <div class="features">
                 <img src="./pictures/responsive.png" alt="Responsive-mobile">
                 <p class="feature-name">RESPONSIVE</p>
@@ -59,54 +69,57 @@
             </div>
         </div>
     </section>
-    <section>
-        <div>
+    <section class="desktop">
+        <div class="dt">
             <div>
-                <p>THE ONLY WORDPRESS THEME YOU'LL EVER NEED</p>
+                <p class="only-word-press">THE ONLY WORDPRESS THEME YOU'LL EVER NEED</p>
                 <div class="dot"><i class='bx bx-dots-horizontal-rounded'></i></div>
                 <p>Total really can do it all. Between the front-end Visual Composer drag & drop page builder, the feature rich live theme Customizer, premium Revolution & Layer Sliders, fully customizable header and footer builders and more there’s nothing Total can’t do. Don’t believe us? Checkout our sample demos – all easily imported with the all new Total Demo Importer.</p>
                 <button><i class='bx bxs-cog'></i> VIEW ALL FEATURES</button>
             </div>
-            <div>
+            <div class="desktop">
                 <img src="./pictures/desktop.png" alt="Total desktop theme">
             </div>
         </div>
     </section>
     <section>
         <div>
-            <p>AS REVIEWED ON...</p>
+            <p class="reviewed">AS REVIEWED ON...</p>
         </div>
-        <div class="review image">
-            <img src="./pictures/logos.png" alt="review logos">
+        <div >
+            <img src="./pictures/logos.png" alt="review logos" class="review image" width="100%">
         </div>
     </section>
+
     <section>
-        <div>
+        <div class="build">
             <div>
                 <img src="./pictures/editor.png" alt="Graphix editor">
             </div>
             <div>
-                <p>BUILD CUSTOM PAGES WITH THE EASY DRAG & DROP BUILDER</p>
+                <p class="build-custom">BUILD CUSTOM PAGES WITH THE EASY DRAG & DROP BUILDER</p>
                 <div class="dot"><i class='bx bx-dots-horizontal-rounded'></i></div>
                 <p>Build anything you want using Total’s easy Visual Composer drag & drop page builder. With over 90+ builder modules for everything including icons, accordions, headings, portfolio grids, social links, image sliders, bulleted lists, WooCommerce carousels, feature boxes, dividers, pricing tables and much more there’s nothing you can’t create.</p>
                 <button>VIEW THE BUILDER MODULES</button>
             </div>
         </div>
     </section>
-    <section>
-        <p>18,000+ HAPPY CUSTOMERS</p>
+    <section class="happy-customer">
+        
+        <p class="hap">18,000+ HAPPY CUSTOMERS</p>
         <p>I have used the Total WordPress theme on a number of different websites due to it’s high level of versatility, ease of use and customization. You can really build anything with this theme!</p>
         <div><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i></div>
+        
     </section>
-    <section>
+    <section class="get-started">
         <div>
         <p>GET STARTED WITH TOTAL IN 60 SECONDS OR LESS</p>
-        <button><p>GET STARTED</p><i class='bx bx-chevrons-right'></i></button>
+        <button>GET STARTED<i class='bx bx-chevrons-right'></i></button>
         </div>
     </section>
 
     <footer>
-        <div>
+        <div class="foot">
             <div>
                 <p class="footer-bold">About Total</p>
                 <p>Total is the most flexible WordPress theme you'll ever meet, and it's quite possibly the last theme you ever need or want to buy. Don't believe us? Just checkout the live theme demos.</p>
@@ -129,18 +142,30 @@
             <div>
                 <p class="footer-bold">Get Social</p>
                 <p>Follow us on all of our social media accounts to stay up to date with the latest Total news, tips and updates.</p>
-                <div>
-                    <div class="fb"><a href="#"></a><i class='bx bxl-facebook-circle'></i></div>
-                    <div class="twitter"><a href="#"></a><i class='bx bxl-twitter'></i></div>
-                    <div class="pintress"><a href="#"><i class='bx bxl-pinterest'></i></a></div>
+                <div class="social-icon">
+                    <a href="#"class="fb"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="#" class="x"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"class="pintress"><i class='bx bxl-pinterest'></i></a>
+                    <a href="#" class="rss"><i class='bx bx-rss'></i></a>
                 </div>
-                <div class="rss"><a href="#"><i class='bx bx-rss'></i></a></div>
+                
             </div>
         </div>
-        <div>
+        <div class="Copyright">
             <p>Copyright 2025 Total WP Theme All Rights Reserved</p>
         </div>
         <div class="up-arrow"><a href="#up"><i class='bx bxs-chevrons-up'></i></a></div>
     </footer>
+
+    <script>
+    const ham = document.querySelector(".hamburger");
+    const nav = document.querySelector(".nav-links");
+
+    ham.addEventListener("click", () => {
+        nav.classList.toggle("open");
+        ham.classList.toggle("active");
+    });
+</script>
+
 </body>
 </html>
